@@ -1,0 +1,1 @@
+36 * * * * /var/lib/asterisk/bin/issabelpbx-cron-scheduler.php

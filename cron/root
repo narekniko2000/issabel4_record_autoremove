@@ -1,0 +1,3 @@
+10 * * * * /var/lib/asterisk/bin/issabelpbx-cron-scheduler.php
+0 2 * * * /root/bash_cdr_remove/remove_mysql.sh
+0 2 * * * /root/bash_cdr_remove/remove_records.sh
